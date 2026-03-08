@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>新地图加载中｜开放世界式新人入职引导企划</title>
+  <style>
+    :root {
+      --bg: #070b17;
+      --panel: rgba(255,255,255,0.06);
+      --panel-strong: rgba(255,255,255,0.09);
+      --text: #eef2ff;
+      --muted: #b8c0e0;
+      --accent: #78e7ff;
+      --accent2: #8b7cff;
+      --line: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(120,231,255,0.18), transparent 28%),
+        radial-gradient(circle at top right, rgba(139,124,255,0.16), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { width: min(1100px, calc(100% - 40px)); margin: 0 auto; }
+    .hero { padding: 72px 0 44px; border-bottom: 1px solid var(--line); }
+    .badge {
+      display:inline-block; padding:10px 16px; border:1px solid rgba(120,231,255,0.3);
+      border-radius:999px; background:rgba(255,255,255,0.05); color:#dffbff; font-size:14px;
+    }
+    h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.08; margin: 18px 0; }
+    .subtitle { font-size: clamp(17px, 2.2vw, 22px); color: var(--muted); max-width: 820px; }
+    .tags { display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; }
+    .tag { background:rgba(255,255,255,0.08); border:1px solid var(--line); border-radius:999px; padding:9px 14px; font-size:14px; }
+    section { padding: 34px 0; }
+    .grid3, .grid2 { display:grid; gap:20px; }
+    .grid3 { grid-template-columns: repeat(3, 1fr); }
+    .grid2 { grid-template-columns: repeat(2, 1fr); }
+    .card {
+      background: var(--panel); border:1px solid var(--line); border-radius: 24px; padding: 24px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 18px 50px rgba(0,0,0,0.18);
+    }
+    .card h3, .card h4 { margin: 0 0 8px; }
+    .eyebrow {
+      color: var(--accent); font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+      margin-bottom: 8px; display:block;
+    }
+    h2 { font-size: clamp(28px, 4vw, 42px); margin: 4px 0 12px; }
+    p { margin: 0; }
+    .muted { color: var(--muted); }
+    .concept {
+      background: linear-gradient(135deg, rgba(120,231,255,0.12), rgba(139,124,255,0.10));
+      border:1px solid rgba(120,231,255,0.16);
+      border-radius: 30px; padding: 30px;
+    }
+    .task { display:flex; flex-direction:column; gap:14px; }
+    .reward {
+      align-self:flex-start; background: rgba(120,231,255,0.12); color: #dffbff; border: 1px solid rgba(120,231,255,0.22);
+      padding:8px 14px; border-radius:999px; font-size:14px;
+    }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin: 10px 0; color: var(--muted); }
+    .copy-box { background: rgba(5,10,24,0.65); }
+    .footer-space { padding-bottom: 70px; }
+    .top-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+    .btn {
+      display:inline-block; text-decoration:none; color:var(--text); border:1px solid var(--line);
+      background: var(--panel-strong); padding:12px 18px; border-radius:14px; font-size:15px;
+    }
+    .btn.primary { background: linear-gradient(135deg, rgba(120,231,255,0.22), rgba(139,124,255,0.18)); border-color: rgba(120,231,255,0.22); }
+    .small-note { margin-top: 10px; font-size: 13px; color: #8e98bc; }
+    @media (max-width: 860px) {
+      .grid3, .grid2 { grid-template-columns: 1fr; }
+      .hero { padding-top: 56px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">作品集项目 · AI辅助内容创意 × 组织沟通实践</span>
+      <h1>新地图加载中：<br>开放世界式新人入职引导企划</h1>
+      <p class="subtitle">将员工培训与破冰活动结合，以“开放世界探索 + 新手村引导”为核心设定，通过任务打卡、制度解锁、组队互动和奖励机制，帮助新员工在更轻松、更有参与感的体验中完成信息学习与团队融入。</p>
+      <div class="tags">
+        <span class="tag">活动策划</span>
+        <span class="tag">内容创意</span>
+        <span class="tag">组织沟通</span>
+        <span class="tag">培训设计</span>
+        <span class="tag">AI辅助</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn primary" href="#tasks">查看任务系统</a>
+        <a class="btn" href="#ai">查看AI应用</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container grid3">
+      <div class="card">
+        <span class="eyebrow">项目背景</span>
+        <p class="muted">传统入职培训常以单向信息传递为主，新员工容易出现参与感不足、记忆点低和融入节奏慢的问题。</p>
+      </div>
+      <div class="card">
+        <span class="eyebrow">项目目标</span>
+        <p class="muted">让新员工在“边探索、边互动、边学习”的过程中，完成对制度、流程、协作关系和团队氛围的初步认知。</p>
+      </div>
+      <div class="card">
+        <span class="eyebrow">核心概念</span>
+        <p class="muted">老员工或 HR 作为“新手村引导员”，带领新人在开放世界式任务地图中逐步解锁组织信息与团队连接。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container concept">
+      <span class="eyebrow">Concept</span>
+      <h2>把入职培训做成一场“新地图探索”</h2>
+      <p class="muted">新员工进入组织时，最需要的并不只是制度说明，而是“知道自己在哪里、可以找谁、接下来该怎么走”。因此，本项目将 onboarding 设计为一场带有开放世界感的探索体验：新人从“初始登录”开始，在引导员陪伴下完成主线与支线任务，逐步认识组织规则、常用工具、办公动线和团队关系，并通过游戏化激励机制增强参与感与记忆度。</p>
+    </div>
+  </section>
+
+  <section id="tasks">
+    <div class="container">
+      <span class="eyebrow">Quest Design</span>
+      <h2>任务系统设计</h2>
+      <p class="muted" style="max-width:780px; margin-bottom: 22px;">通过“主线任务 + 支线任务 + 结业奖励”机制，将制度学习、团队认知和破冰互动拆分为更轻量的体验节点。</p>
+      <div class="grid2">
+        <div class="card task">
+          <h3>主线任务 01｜初始登录</h3>
+          <p class="muted">完成欢迎签到、领取新人身份卡，并在互动墙留下你的“开局关键词”。</p>
+          <span class="reward">奖励：新手补给包 / 入职纪念贴纸</span>
+        </div>
+        <div class="card task">
+          <h3>主线任务 02｜地图解锁</h3>
+          <p class="muted">通过打卡点位与任务地图，认识办公区域、协作入口、常用平台和关键制度信息。</p>
+          <span class="reward">奖励：制度通关徽章 / 集章进度 +1</span>
+        </div>
+        <div class="card task">
+          <h3>主线任务 03｜新手村引导</h3>
+          <p class="muted">由老员工或 HR 担任引导员，带领新人完成协作工具熟悉、制度答疑和团队介绍。</p>
+          <span class="reward">奖励：组队协作徽章 / 集章进度 +1</span>
+        </div>
+        <div class="card task">
+          <h3>支线任务 01｜知识补给站</h3>
+          <p class="muted">通过轻量问答、闯关卡或卡牌抽取形式，学习请假、报销、信息安全、协作规范等内容。</p>
+          <span class="reward">奖励：经验值 +50 / 答题道具卡</span>
+        </div>
+        <div class="card task">
+          <h3>支线任务 02｜第一次组队</h3>
+          <p class="muted">通过破冰小游戏、随机组队和共创挑战，让新员工更自然地认识同事与团队。</p>
+          <span class="reward">奖励：组队成功礼包 / 集章进度 +1</span>
+        </div>
+        <div class="card task">
+          <h3>终章任务｜点亮新地图</h3>
+          <p class="muted">完成全部学习与互动后，领取结业奖励，并写下一句给下一位新人的“开局提示”。</p>
+          <span class="reward">奖励：限定周边 / 新人通关证书</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container grid2">
+      <div class="card">
+        <span class="eyebrow">Mechanics</span>
+        <h2>玩法机制</h2>
+        <ul>
+          <li>每位新人领取一张“探索地图”与身份卡，按任务点位逐步解锁信息。</li>
+          <li>完成制度学习、工具熟悉、团队互动等任务可获得集章或经验值。</li>
+          <li>老员工 / HR 作为引导员参与任务解释、答疑与互动协作。</li>
+          <li>奖励机制分为即时奖励与结业奖励，兼顾参与感与成就感。</li>
+          <li>学习内容不做生硬灌输，而是拆解成可完成、可互动、可记忆的小任务。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="eyebrow">Ice Breaking</span>
+        <h2>破冰与连接设计</h2>
+        <ul>
+          <li>通过“第一次组队”任务，让新员工和不同同事完成轻量共创挑战。</li>
+          <li>设计破冰卡牌，如“我的隐藏技能”“我的协作习惯”“我最想解锁的地图”。</li>
+          <li>在知识学习后设置小游戏或问答互动，让信息传递与情绪连接自然衔接。</li>
+          <li>结尾设置“留下坐标”环节，请新人写给下一位新人的一句开局提示。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ai">
+    <div class="container grid2">
+      <div>
+        <span class="eyebrow">AI Support</span>
+        <h2>AI 如何参与这场活动</h2>
+        <div class="card" style="margin-bottom:14px;"><p class="muted">前期用 AI 发散活动主题、任务命名与世界观包装，使活动兼具年轻感与组织沟通目标。</p></div>
+        <div class="card" style="margin-bottom:14px;"><p class="muted">使用 AI 辅助拆解培训内容，将制度信息转化为更易理解的任务卡、问答卡和互动脚本。</p></div>
+        <div class="card" style="margin-bottom:14px;"><p class="muted">通过 AI 生成邀请文案、活动海报 slogan、主持串词与任务说明，提升内容策划效率。</p></div>
+        <div class="card"><p class="muted">利用 AI 整理现场执行清单、物料表、分工表和复盘框架，提高协同与沉淀效率。</p></div>
+      </div>
+      <div class="card">
+        <span class="eyebrow">Deliverables</span>
+        <h2>项目产出</h2>
+        <ul>
+          <li>活动主视觉与主题命名</li>
+          <li>活动流程图与任务地图</li>
+          <li>新人身份卡与集章系统设计</li>
+          <li>制度学习问答卡 / 打卡任务说明</li>
+          <li>主持串词 / 邀请文案 / 宣发文案</li>
+          <li>活动复盘模板与反馈整理框架</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container card">
+      <span class="eyebrow">Sample Copy</span>
+      <h2>示例文案</h2>
+      <div class="grid2" style="margin-top:18px;">
+        <div class="card copy-box">
+          <h4>活动主文案</h4>
+          <p class="muted">欢迎来到你的新地图。<br>这里不只有规则和流程，<br>还有会一起并肩作战的队友、需要慢慢点亮的协作路径，以及属于你的第一份开局体验。</p>
+        </div>
+        <div class="card copy-box">
+          <h4>邀请文案</h4>
+          <p class="muted">这不是一场照本宣科的入职培训，更像一次轻松一点的“新地图探索”。你会在任务打卡中认识制度、工具与团队，也会在互动和组队中认识未来一起合作的人。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="footer-space">
+    <div class="container grid2">
+      <div class="card">
+        <span class="eyebrow">Project Value</span>
+        <h2>项目价值</h2>
+        <ul>
+          <li>将制度学习从“被动接收”转为“主动探索”，提升内容吸收效率。</li>
+          <li>通过任务化设计增强新人参与感、记忆点与组织连接感。</li>
+          <li>结合 AI 提高活动策划、文案生成、流程整理与复盘沉淀效率。</li>
+          <li>兼顾 BP 场景下的组织温度、内容表达与流程效率。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="eyebrow">Review</span>
+        <h2>项目复盘</h2>
+        <p class="muted">这次策划尝试把新人 onboarding 从“流程导向”转向“体验导向”。AI 在其中承担了内容发散、文案优化、任务说明生成与复盘整理的辅助角色；而真正决定活动是否有温度、是否能建立连接的，仍然是对新人感受、组织语境和协作关系的理解。这个项目也体现了我希望在 BP（AI方向）岗位中进一步发展的能力：用更有内容感和参与感的方式，让组织沟通更清晰、流程更高效、体验更有温度。</p>
+      </div>
+    </div>
+    <div class="container small-note">Portfolio project by Tamishow · Built for campus recruitment showcase</div>
+  </section>
+</body>
+</html>
